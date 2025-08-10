@@ -223,7 +223,7 @@ brightness -l                             # macOS brightness
 
 ## 📄 License
 
-MIT License - see LICENSE file for details
+Apache License - see LICENSE file for details
 
 ## 🆘 Support
 
